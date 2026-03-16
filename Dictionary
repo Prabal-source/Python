@@ -1,0 +1,23 @@
+rafale{
+
+"role": "multirole",
+
+"manufacturer": "Dassault Aviation",
+
+"variants":3,
+
+"gen":4.5,
+
+"engine": "SNECMA M88 Turbofan",
+
+ "hardpoint":14,
+
+}
+
+rafale["country"]="France"
+
+rafale["role"]='Onnirole
+
+rafale.pop("hardpoint") 12
+
+print(rafale)
